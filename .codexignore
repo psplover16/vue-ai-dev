@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.git/
+coverage/
+*.log
+*.png
+*.jpg
+*.mp4
